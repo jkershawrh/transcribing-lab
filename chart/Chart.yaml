@@ -1,0 +1,18 @@
+apiVersion: v2
+name: transcribing-lab
+description: Transcribing Lab — Compose transcribing-customer-service-quickstart drift-canary-quickstart into a governed transcribing pipeline on OpenShift.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+maintainers:
+  - name: praxis-lab factory
+    url: https://github.com/jkershawrh/praxis-lab
+keywords: [transcribing, openshift-ai, quickstart]
+dependencies:
+  - name: transcribing-customer-service
+    version: 0.1.0
+    repository: file://../transcribing-customer-service-quickstart/chart
+  - name: drift-canary
+    version: 0.1.0
+    repository: file://../drift-canary-quickstart/chart
+
