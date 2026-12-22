@@ -1,10 +1,13 @@
 quickstarts:
   - capability: transcription
     repository: https://github.com/jkershawrh/transcribe-cpu-quickstart
-    revision: 6f60477c305a06897dee2b55ab845884c46ee1d0
+    revision: 184d140dd7f6ae2408ade8838fccc5f5ef501338
+    image_source_revision: 6f60477c305a06897dee2b55ab845884c46ee1d0
   - capability: classification
     repository: https://github.com/jkershawrh/classification-quickstart
-    revision: efbcaa4161aa3065f13d9fa94435c88cc416b0f9
+    revision: 7ba12065cb2836ecd6985ccdd96b0f3c95ee9a88
+    image_source_revision: efbcaa4161aa3065f13d9fa94435c88cc416b0f9
   - capability: extraction
     repository: https://github.com/jkershawrh/extraction-quickstart
-    revision: b074e1ee8e99e7f87b60de3c5ee8b6e3a4eb03d1
+    revision: 0045ab0f21711ec8a667603d129df5111e1eef3f
+    image_source_revision: b074e1ee8e99e7f87b60de3c5ee8b6e3a4eb03d1
