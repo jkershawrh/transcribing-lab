@@ -1,0 +1,19 @@
+stages:
+  contracts:
+    status: GREEN
+    evidence: The pinned quickstarts passed their OpenAPI checks and Helm rendered the composed chart.
+  unit:
+    status: GREEN
+    evidence: Each pinned application revision passed its unit and local integration tests.
+  workload:
+    status: GREEN
+    evidence: evidence/2026-12-22-openshift-pilot.md
+  learning_content:
+    status: GREEN
+    evidence: Antora 3.2 built both learner pages and the guide defines the expected artifacts and competency rubric.
+  launchpad_order:
+    status: AMBER
+    evidence: Launchpad accepted one internal order; provisioning and learner access are separate checks.
+  learner_access:
+    status: AMBER
+    evidence: Awaiting verification from a provisioned Showroom seat.
