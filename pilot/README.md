@@ -22,5 +22,6 @@ consume the transcript from the first service.
 ## Evidence
 
 [The OpenShift pilot run](evidence/2026-12-22-openshift-pilot.md) verified the
-WAV-to-JSON workload. A Launchpad order, learner credentials, and target
-execution-cluster placement remain separate acceptance gates.
+WAV-to-JSON workload. The [validation matrix](validation_matrix.yaml) also
+records the separate one-seat Launchpad order, Showroom access, and learner
+terminal workload checks.

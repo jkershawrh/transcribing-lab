@@ -12,8 +12,8 @@ stages:
     status: GREEN
     evidence: Antora 3.2 built both learner pages and the guide defines the expected artifacts and competency rubric.
   launchpad_order:
-    status: AMBER
-    evidence: Launchpad accepted one internal order; provisioning and learner access are separate checks.
+    status: GREEN
+    evidence: Launchpad accepted one internal order, then reported the workshop and its only seat ready.
   learner_access:
-    status: AMBER
-    evidence: Awaiting verification from a provisioned Showroom seat.
+    status: GREEN
+    evidence: The provisioned Showroom served both guide pages and the terminal; the synthetic WAV returned the expected outputs from the seat terminal container.
