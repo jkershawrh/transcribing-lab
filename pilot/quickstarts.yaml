@@ -1,0 +1,10 @@
+quickstarts:
+  - capability: transcription
+    repository: https://github.com/jkershawrh/transcribe-cpu-quickstart
+    revision: 6f60477c305a06897dee2b55ab845884c46ee1d0
+  - capability: classification
+    repository: https://github.com/jkershawrh/classification-quickstart
+    revision: efbcaa4161aa3065f13d9fa94435c88cc416b0f9
+  - capability: extraction
+    repository: https://github.com/jkershawrh/extraction-quickstart
+    revision: b074e1ee8e99e7f87b60de3c5ee8b6e3a4eb03d1

@@ -1,0 +1,5 @@
+name: cpu-audio-pipeline
+title: CPU Audio Processing Lab
+version: ~
+nav:
+  - modules/ROOT/nav.adoc

@@ -1,0 +1,12 @@
+apiVersion: v2
+name: cpu-audio-pipeline
+description: Turn WAV audio into a transcript, an intent label, and structured fields.
+type: application
+version: 0.1.0
+dependencies:
+  - name: transcribe-cpu-quickstart
+    version: 0.1.0
+  - name: classification-quickstart
+    version: 0.1.0
+  - name: extraction-quickstart
+    version: 0.1.0

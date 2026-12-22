@@ -1,0 +1,14 @@
+= CPU audio processing
+
+Turn a WAV recording into a transcript, an intent label, and a JSON field map.
+Three reusable services run on Red Hat OpenShift. The transcription service
+sends audio to a CPU speech model; the other two services apply independent,
+deployment-configured rules.
+
+* Show: inspect the three deployments in OpenShift Developer Topology.
+* Learn: identify which endpoint changes audio into text and which consume it.
+* Do: submit synthetic audio and pass the transcript to each text service.
+* Prove: save the transcript, label, and fields; explain why a missing field is `null`.
+
+The pilot validates rule-based post-processing. It does not assess transcript
+quality across accents, languages, or noisy audio.

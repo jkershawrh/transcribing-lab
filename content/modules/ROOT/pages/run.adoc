@@ -1,0 +1,39 @@
+= Run and verify the workload
+
+Use the provisioned lab namespace. Confirm that the transcription,
+classification, and extraction deployments have a ready replica in the
+OpenShift console before beginning.
+
+In a local terminal authenticated to OpenShift, open three port-forwards:
+
+[source,bash]
+----
+oc port-forward service/transcribe-cpu-quickstart 8081:8080
+oc port-forward service/classification-quickstart 8082:8080
+oc port-forward service/extraction-quickstart 8083:8080
+----
+
+Record a short WAV fixture saying, “The blue package arrived on Tuesday.
+Please update the delivery address.” Run the workload from a separate terminal:
+
+[source,bash]
+----
+curl --fail-with-body -F 'file=@fixture.wav;type=audio/wav' \
+  http://localhost:8081/v1/audio/transcriptions > transcript.json
+curl --fail-with-body -H 'Content-Type: application/json' \
+  --data-binary @transcript.json http://localhost:8082/classify > intent.json
+curl --fail-with-body -H 'Content-Type: application/json' \
+  --data-binary @transcript.json http://localhost:8083/extract > fields.json
+cat transcript.json intent.json fields.json
+----
+
+The fixture should produce legible text, the `delivery_address` intent, and
+the fields `arrival_day: Tuesday` and `package_color: blue`. Try another
+recording without a color and verify that the color field is `null`.
+
+== Competency rubric
+
+* Developing: identify the three services and submit a WAV file.
+* Proficient: produce all three JSON artifacts with the expected values.
+* Advanced: explain the result for an ambiguous intent or missing field and
+  distinguish a transcription error from a rule that did not match.

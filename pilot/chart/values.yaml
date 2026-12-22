@@ -1,0 +1,12 @@
+transcribe-cpu-quickstart:
+  transcription_model: large-v3
+classification-quickstart:
+  classification_rules:
+    delivery_address:
+      - delivery address
+    billing:
+      - billing statement
+extraction-quickstart:
+  extraction_rules:
+    arrival_day: '\barrived on (?P<value>\w+)'
+    package_color: '\bthe (?P<value>\w+) package'
